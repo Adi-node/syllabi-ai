@@ -1,4 +1,4 @@
-import { Model, Schema } from "mongoose";
+import { model , Schema } from "mongoose";
 
 const lessonSchema = new Schema({
     title:{
@@ -15,8 +15,9 @@ const lessonSchema = new Schema({
     },
     module:{
         type:Schema.Types.ObjectId,
-        ref:'Module'
+        ref:'Module',
+        required:true
     }
 })
 
-export const lessonModel = new Model('Lesson',lessonSchema);
+export const lessonModel = model('Lesson',lessonSchema);

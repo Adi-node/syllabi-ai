@@ -1,4 +1,4 @@
-import mongoose, { Model, Schema } from "mongoose";
+import mongoose, { model, Model, Schema } from "mongoose";
 
 const moduleSchema = new Schema({
     title:{
@@ -16,4 +16,4 @@ const moduleSchema = new Schema({
     }]
 },{timestamps:true})
 
-export const moduleModel = new Model('Module',moduleSchema);
+export const moduleModel = model('Module',moduleSchema);

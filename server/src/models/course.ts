@@ -1,4 +1,4 @@
-import mongoose, { Model, Schema } from "mongoose";
+import mongoose, { model, Model, Schema } from "mongoose";
 
 const courseSchema = new Schema({
     title:{
@@ -20,4 +20,4 @@ const courseSchema = new Schema({
     }]
 },{timestamps:true})
 
-export const courseModel = new Model('Course',courseSchema) ;
+export const courseModel = model('Course',courseSchema) ;
